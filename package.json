@@ -1,0 +1,16 @@
+{
+  "name": "ofx-qfx-bank-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit OFX, QFX, and QBO bank files before QuickBooks import.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "ofx-qfx-bank-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/qfx-to-qbo",
+  "author": "PDFFields <ezra@pdffields.com>"
+}
